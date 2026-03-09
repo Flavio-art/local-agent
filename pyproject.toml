@@ -1,0 +1,15 @@
+[project]
+name = "local-agent"
+version = "0.1.0"
+description = "Local AI coding agent using LangGraph + vLLM + Qwen2.5-Coder-32B"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph",
+    "langchain",
+    "langchain-openai",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
